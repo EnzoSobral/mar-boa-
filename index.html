@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Viagem para Ubatuba (SP) de 12 a 15 de março de 2027, com transporte e hospedagem. R$ 699,00 por pessoa.">
+  <title>Destino Azul 🌊| Viagem para Ubatuba</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/icones.css">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <header class="cabecalho">
+    <a class="logo" href="index.html"><i class="icone i-onda" aria-hidden="true"></i> maré boa<span class="ponto">.</span></a>
+    <input type="checkbox" id="alternarMenu" class="alternar-menu" aria-label="Abrir ou fechar o menu">
+    <label for="alternarMenu" class="botao-menu" aria-hidden="true"><i class="icone i-menu"></i><i class="icone i-fechar"></i></label>
+    <nav class="menu">
+      <a href="index.html#inicio">Início</a>
+      <a href="index.html#viagem">A viagem</a>
+      <a href="index.html#roteiro">Roteiro</a>
+      <a href="index.html#duvidas">Dúvidas</a>
+      <a class="botao botao-pequeno" href="inscricao.html">Inscrição</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="destaque" id="inicio">
+      <div class="conteudo-destaque">
+        <span class="etiqueta">Sol, mar e novas histórias</span>
+        <h1>Seu próximo destino é <em>perto do mar.</em></h1>
+        <p>Quatro dias em Ubatuba, no litoral norte de São Paulo, com transporte e hospedagem incluídos.</p>
+        <div class="acoes">
+          <a class="botao" href="#viagem">Conhecer a viagem <i class="icone i-seta" aria-hidden="true"></i></a>
+          <a class="botao botao-contorno" href="inscricao.html">Fazer inscrição</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="faixa-dados" aria-label="Resumo da viagem">
+      <div><span><i class="icone i-pin" aria-hidden="true"></i></span><strong>Ubatuba – SP</strong><small>Destino</small></div>
+      <div><span><i class="icone i-calendario" aria-hidden="true"></i></span><strong>12 a 15 de março de 2027</strong><small>Datas</small></div>
+      <div><span><i class="icone i-relogio" aria-hidden="true"></i></span><strong>4 dias e 3 noites</strong><small>Duração</small></div>
+      <div><span><i class="icone i-cartao" aria-hidden="true"></i></span><strong>R$ 699,00</strong><small>Por pessoa</small></div>
+    </section>
+
+    <!-- Contagem regressiva: só aparece quando o JavaScript está ativo -->
+    <section class="contagem" id="contagem" hidden aria-label="Contagem regressiva">
+      <p id="textoContagem"></p>
+      <div class="relogio">
+        <div><strong id="dias">0</strong><span>dias</span></div>
+        <div><strong id="horas">0</strong><span>horas</span></div>
+        <div><strong id="minutos">0</strong><span>minutos</span></div>
+        <div><strong id="segundos">0</strong><span>segundos</span></div>
+      </div>
+    </section>
+
+    <section class="secao" id="viagem">
+      <div class="titulo-secao">
+        <span class="etiqueta">A viagem</span>
+        <h2>Uma viagem para <em>guardar na memória</em></h2>
+        <p>Ubatuba reúne dezenas de praias, trilhas e cachoeiras entre o mar e a Serra do Mar.</p>
+      </div>
+
+      <article class="cartao-viagem">
+        <div class="foto-viagem" role="img" aria-label="Foto ilustrativa de uma praia"></div>
+        <div class="informacoes-viagem">
+          <span class="selo">Pacote especial</span>
+          <h3>Ubatuba: quatro dias de verão</h3>
+          <dl class="detalhes">
+            <div><dt><i class="icone i-onibus" aria-hidden="true"></i> Transporte</dt><dd>Ida e volta, saindo da escola</dd></div>
+            <div><dt><i class="icone i-cama" aria-hidden="true"></i> Hospedagem</dt><dd>3 noites em pousada</dd></div>
+            <div><dt><i class="icone i-pessoas" aria-hidden="true"></i> Grupo</dt><dd>Até 40 participantes</dd></div>
+            <div><dt><i class="icone i-cartao" aria-hidden="true"></i> Pagamento</dt><dd>Pix, cartão ou a combinar</dd></div>
+          </dl>
+          <!-- Simulador de valor (aparece com JavaScript) -->
+          <div class="simulador" id="simulador" hidden>
+            <label for="quantidade">Simule para quantas pessoas:</label>
+            <div class="contador">
+              <button type="button" id="botaoMenos" aria-label="Diminuir">−</button>
+              <input id="quantidade" type="number" min="1" max="20" value="1">
+              <button type="button" id="botaoMais" aria-label="Aumentar">+</button>
+            </div>
+            <p>Total estimado: <strong id="totalSimulado">R$ 699,00</strong></p>
+          </div>
+
+          <div class="preco">
+            <p><strong>R$ 699,00</strong> por pessoa</p>
+            <a class="botao" href="inscricao.html">Quero participar</a>
+          </div>
+        </div>
+      </article>
+
+      <div class="duas-listas">
+        <div class="cartao-lista">
+          <h3>O que está incluso</h3>
+          <ul class="lista-icones incluso">
+            <li><i class="icone i-check" aria-hidden="true"></i> Transporte de ida e volta</li>
+            <li><i class="icone i-check" aria-hidden="true"></i> 3 noites de hospedagem</li>
+            <li><i class="icone i-check" aria-hidden="true"></i> Acompanhamento da equipe</li>
+          </ul>
+        </div>
+        <div class="cartao-lista">
+          <h3>Não está incluso</h3>
+          <ul class="lista-icones">
+            <li><i class="icone i-x" aria-hidden="true"></i> Refeições além do que a pousada oferece</li>
+            <li><i class="icone i-x" aria-hidden="true"></i> Passeios opcionais</li>
+            <li><i class="icone i-x" aria-hidden="true"></i> Gastos pessoais</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="faixa-areia" id="sobre">
+      <div class="secao">
+        <div class="titulo-secao">
+          <span class="etiqueta">Benefícios</span>
+          <h2>Por que viajar com a <em>Maré Boa?</em></h2>
+        </div>
+        <div class="beneficios">
+          <article><span class="circulo"><i class="icone i-onda" aria-hidden="true"></i></span><h3>Pé na areia</h3><p>Tempo livre para aproveitar o mar e as paisagens.</p></article>
+          <article><span class="circulo"><i class="icone i-bussola" aria-hidden="true"></i></span><h3>Novas experiências</h3><p>Conheça praias e lugares especiais de Ubatuba.</p></article>
+          <article><span class="circulo"><i class="icone i-pessoas" aria-hidden="true"></i></span><h3>Boa companhia</h3><p>Uma oportunidade para fazer novas amizades.</p></article>
+          <article><span class="circulo"><i class="icone i-onibus" aria-hidden="true"></i></span><h3>Praticidade</h3><p>Transporte e hospedagem reunidos em um só pacote.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao" id="roteiro">
+      <div class="titulo-secao">
+        <span class="etiqueta">Roteiro</span>
+        <h2>Dia a dia da <em>viagem</em></h2>
+        <p>Sugestão de programação, sujeita a ajustes conforme o clima.</p>
+      </div>
+      <ol class="roteiro">
+        <li><span class="dia">12 mar</span><div><h3>Saída e chegada</h3><p>Embarque pela manhã, chegada à pousada e primeiro mergulho no fim da tarde.</p></div></li>
+        <li><span class="dia">13 mar</span><div><h3>Dia de praia</h3><p>Manhã livre na praia, almoço em grupo e passeio pela orla ao pôr do sol.</p></div></li>
+        <li><span class="dia">14 mar</span><div><h3>Passeio pela região</h3><p>Visita a praias próximas e a pontos turísticos da cidade, com tempo livre.</p></div></li>
+        <li><span class="dia">15 mar</span><div><h3>Despedida</h3><p>Café da manhã, última caminhada na areia e retorno à tarde.</p></div></li>
+      </ol>
+    </section>
+
+    <section class="faixa-areia">
+      <div class="secao duvidas" id="duvidas">
+        <div class="titulo-secao">
+          <span class="etiqueta">Dúvidas</span>
+          <h2>Perguntas <em>frequentes</em></h2>
+        </div>
+        <details><summary>Quando é a viagem?</summary><p>De 12 a 15 de março de 2027, com 4 dias e 3 noites.</p></details>
+        <details><summary>O que está incluído no valor?</summary><p>Transporte de ida e volta e três noites de hospedagem.</p></details>
+        <details><summary>Quais são as formas de pagamento?</summary><p>Pix, cartão de crédito ou a combinar. Informe sua preferência no formulário de inscrição.</p></details>
+        <details><summary>O que levar na mala?</summary><p>Documento com foto, roupa de banho, protetor solar, boné, garrafa de água e medicamentos de uso pessoal.</p></details>
+        <details><summary>A inscrição garante minha vaga?</summary><p>O formulário registra seu interesse. A confirmação da vaga é feita pela equipe, por contato direto.</p></details>
+      </div>
+    </section>
+
+    <section class="chamada">
+      <h2>O mar está chamando.</h2>
+      <p>Preencha o formulário e garanta o seu lugar na viagem.</p>
+      <a class="botao" href="inscricao.html">Fazer inscrição</a>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="colunas-rodape">
+      <div>
+        <a class="logo" href="index.html"><i class="icone i-onda" aria-hidden="true"></i> maré boa<span class="ponto">.</span></a>
+        <p>Seu próximo destino é perto do mar.</p>
+      </div>
+      <nav aria-label="Navegação do rodapé">
+        <h4>Navegação</h4>
+        <a href="index.html#viagem">A viagem</a>
+        <a href="index.html#roteiro">Roteiro</a>
+        <a href="index.html#duvidas">Dúvidas</a>
+        <a href="inscricao.html">Inscrição</a>
+      </nav>
+      <div>
+        <h4>Contato</h4>
+        <p><i class="icone i-email" aria-hidden="true"></i> contato@mareboa.example</p>
+        <p><i class="icone i-telefone" aria-hidden="true"></i> (12) 90000-0000</p>
+      </div>
+    </div>
+    <p class="direitos">© 2026 Maré Boa Viagens • Site demonstrativo: valores, datas e contatos são fictícios.</p>
+  </footer>
+  <script src="js/site.js" defer></script>
+</body>
+</html>

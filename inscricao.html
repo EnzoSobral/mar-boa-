@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscrição | Maré Boa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/icones.css">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <header class="cabecalho">
+    <a class="logo" href="index.html"><i class="icone i-onda" aria-hidden="true"></i> maré boa<span class="ponto">.</span></a>
+    <input type="checkbox" id="alternarMenu" class="alternar-menu" aria-label="Abrir ou fechar o menu">
+    <label for="alternarMenu" class="botao-menu" aria-hidden="true"><i class="icone i-menu"></i><i class="icone i-fechar"></i></label>
+    <nav class="menu">
+      <a href="index.html#inicio">Início</a>
+      <a href="index.html#viagem">A viagem</a>
+      <a href="index.html#roteiro">Roteiro</a>
+      <a href="index.html#duvidas">Dúvidas</a>
+      <a class="botao botao-pequeno" href="inscricao.html">Inscrição</a>
+    </nav>
+  </header>
+
+  <main class="pagina-inscricao">
+    <section class="lado-foto" aria-label="Foto de praia">
+      <div>
+        <span class="etiqueta">Maré Boa Viagens</span>
+        <h1>O verão fica <em>melhor junto.</em></h1>
+        <p>Ubatuba • 12 a 15 de março de 2027 • R$ 699,00 por pessoa</p>
+      </div>
+    </section>
+
+    <section class="lado-formulario">
+      <div class="caixa-formulario">
+        <a class="voltar" href="index.html"><i class="icone i-voltar" aria-hidden="true"></i> Voltar para o início</a>
+        <h2>Formulário de inscrição</h2>
+        <p class="texto-fraco">Preencha os dados abaixo. Todos os campos marcados com * são obrigatórios.</p>
+
+        <!-- O formulário abre o programa de e-mail do visitante com os dados preenchidos.
+             Troque o endereço abaixo pelo e-mail real de quem receberá as inscrições. -->
+        <form action="mailto:contato@mareboa.example?subject=Inscrição%20Maré%20Boa" method="post" enctype="text/plain">
+          <label for="nome">Nome completo *</label>
+          <input id="nome" name="Nome" type="text" placeholder="Digite seu nome" minlength="3" autocomplete="name" required>
+
+          <label for="email">E-mail *</label>
+          <input id="email" name="E-mail" type="email" placeholder="voce@email.com" autocomplete="email" required>
+
+          <label for="telefone">Telefone com DDD *</label>
+          <input id="telefone" name="Telefone" type="tel" placeholder="(12) 90000-0000" pattern="\(?\d{2}\)?\s?\d{4,5}-?\d{4}" title="Exemplo: (12) 90000-0000" autocomplete="tel" required>
+
+          <div class="dupla">
+            <div>
+              <label for="participantes">Participantes *</label>
+              <select id="participantes" name="Participantes" required>
+                <option value="">Selecione</option>
+                <option>1 pessoa (R$ 699,00)</option>
+                <option>2 pessoas (R$ 1.398,00)</option>
+                <option>3 pessoas (R$ 2.097,00)</option>
+                <option>4 pessoas (R$ 2.796,00)</option>
+                <option>5 ou mais pessoas (a partir de R$ 3.495,00)</option>
+              </select>
+            </div>
+            <div>
+              <label for="pagamento">Forma de pagamento *</label>
+              <select id="pagamento" name="Pagamento" required>
+                <option value="">Selecione</option>
+                <option>Pix</option>
+                <option>Cartão de crédito</option>
+                <option>Dinheiro</option>
+                <option>A combinar</option>
+              </select>
+            </div>
+          </div>
+
+          <label for="mensagem">Observações (alergias, restrições etc.)</label>
+          <textarea id="mensagem" name="Observações" rows="3" maxlength="300"></textarea>
+
+          <p class="total" id="caixaTotal" hidden>Total estimado <strong id="totalCadastro"></strong></p>
+
+          <label class="aceite"><input type="checkbox" name="Confirmação" value="Sim" required> Confirmo que as informações estão corretas. *</label>
+          <button class="botao botao-largo" type="submit">Enviar inscrição</button>
+        </form>
+        <p class="mensagem" id="mensagemEnvio" role="status" aria-live="polite"></p>
+        <p class="aviso">Ao enviar, seu programa de e-mail será aberto com os dados preenchidos. Site demonstrativo, sem venda ou reserva real.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="colunas-rodape">
+      <div>
+        <a class="logo" href="index.html"><i class="icone i-onda" aria-hidden="true"></i> maré boa<span class="ponto">.</span></a>
+        <p>Seu próximo destino é perto do mar.</p>
+      </div>
+      <nav aria-label="Navegação do rodapé">
+        <h4>Navegação</h4>
+        <a href="index.html#viagem">A viagem</a>
+        <a href="index.html#roteiro">Roteiro</a>
+        <a href="index.html#duvidas">Dúvidas</a>
+        <a href="inscricao.html">Inscrição</a>
+      </nav>
+      <div>
+        <h4>Contato</h4>
+        <p><i class="icone i-email" aria-hidden="true"></i> contato@mareboa.example</p>
+        <p><i class="icone i-telefone" aria-hidden="true"></i> (12) 90000-0000</p>
+      </div>
+    </div>
+    <p class="direitos">© 2026 Maré Boa Viagens • Site demonstrativo: valores, datas e contatos são fictícios.</p>
+  </footer>
+  <script src="js/site.js" defer></script>
+</body>
+</html>
